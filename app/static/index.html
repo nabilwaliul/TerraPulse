@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Smart Soil Monitor</title><link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header><div><p class="eyebrow">IoT AGRICULTURE</p><h1>Smart Soil Monitor</h1><p class="sub">Soil quality readings from your ESP32 device</p></div><div class="status"><span id="dot"></span><span id="statusText">Connecting…</span></div></header>
+<main>
+<section class="grid">
+<article class="metric"><span>Soil temperature</span><strong id="soilTemp">—</strong><small>°C</small></article>
+<article class="metric"><span>Soil moisture</span><strong id="moisture">—</strong><small>%</small></article>
+<article class="metric"><span>Soil pH</span><strong id="ph">—</strong><small>pH</small></article>
+<article class="metric"><span>Soil EC</span><strong id="ec">—</strong><small>mS/cm</small></article>
+<article class="metric"><span>Air temperature</span><strong id="airTemp">—</strong><small>°C</small></article>
+<article class="metric"><span>Air humidity</span><strong id="airHumidity">—</strong><small>%</small></article>
+</section>
+<section class="panel"><div class="panel-head"><div><h2>Recent readings</h2><p>Latest 30 recorded measurements</p></div><button id="refreshBtn">Refresh</button></div><canvas id="chart" height="100"></canvas></section>
+<section class="panel"><div class="panel-head"><div><h2>Reading history</h2><p>Most recent records first</p></div></div><div class="table-wrap"><table><thead><tr><th>Time</th><th>Soil °C</th><th>Moisture %</th><th>pH</th><th>EC mS/cm</th><th>Air °C</th><th>Air %</th></tr></thead><tbody id="rows"><tr><td colspan="7">Waiting for data…</td></tr></tbody></table></div></section>
+<p class="foot">Missing sensor values appear as “—”. Dashboard refreshes every 10 seconds.</p>
+</main><script src="/static/dashboard.js"></script>
+</body></html>
