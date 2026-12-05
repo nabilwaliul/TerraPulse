@@ -1,6 +1,11 @@
 # 🌱 TerraPulse — Intelligent Soil Monitoring System
 
 An IoT-based smart soil monitoring platform that collects environmental and soil sensor readings through an ESP32, processes the data using a Python FastAPI backend, stores readings in MySQL, and visualizes monitoring data through a web dashboard.
+<p align="center">
+  <img src="assets/terrapulse-project.jpeg"
+       alt="TerraPulse Smart Soil Monitoring System"
+       width="800">
+</p>
 
 **ESP32 | Arduino C++ | Python | FastAPI | MySQL | JavaScript**
 
