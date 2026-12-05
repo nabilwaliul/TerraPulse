@@ -259,6 +259,8 @@ Never expose MySQL port 3306 to the entire public internet.
 
 - Integration of multi-parameter soil sensors.
 - Soil temperature, pH, and EC monitoring.
+- AI/ML-based soil condition analysis and prediction.
+- ML-based anomaly detection and time-series forecasting.
 - Historical analytics and advanced data visualization.
 - Sensor calibration and validation.
 - Automated irrigation recommendations.
